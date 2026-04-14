@@ -1,6 +1,6 @@
 import React from 'react'
 import Check from './assets/images/icon-success-check.svg'
-import './toast.css'
+import './Toast.css'
 const Toast = () => {
   return (
 
