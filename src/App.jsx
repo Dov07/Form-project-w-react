@@ -1,9 +1,9 @@
 import React from 'react'
-import Form from './form'
+import Form from './Form'
 
 const App = () => {
   return (
-    <Form/>
+   <Form/>
 
     
   )
