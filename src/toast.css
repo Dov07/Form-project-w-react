@@ -1,0 +1,34 @@
+.success-popup{
+    width: 90%;
+    max-width: 30rem;
+    height: auto;
+    position: absolute;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%); /* Popup'ı her ekranda kusursuz ortalar */
+    background-color: var(--Green600);
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.success-header{
+    display: flex;
+    gap: 0.7rem;
+    align-items: center;
+
+
+}
+
+.success-header span{
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--White);
+}
+
+.success-popup p{
+    font-size: 1rem;
+    color: var(--White);
+
+}
+
+
